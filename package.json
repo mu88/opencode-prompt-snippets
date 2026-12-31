@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@mu88/opencode-prompt-snippets",
+  "version": "0.1.0",
+  "description": "Insert configured prompt templates with @ mentions in OpenCode Desktop.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mu88/opencode-prompt-snippets.git"
+  },
+  "keywords": ["opencode", "opencode-plugin", "prompts", "snippets"],
+  "type": "commonjs",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": ["gui/init.js", "gui/plugin.toml"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}

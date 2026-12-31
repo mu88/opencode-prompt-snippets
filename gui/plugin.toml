@@ -1,0 +1,6 @@
+id = "opencode-prompt-snippets"
+name = "Prompt Snippets"
+version = "0.1.0"
+contract = "1.22"
+entry = "init.js"
+description = "Insert configured prompt templates with @ mentions."
